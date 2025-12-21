@@ -1,9 +1,9 @@
 <!-- SYNC IMPACT REPORT:
-Version change: 1.0.0 → 1.0.0 (initial creation)
-Modified principles: None (new file)
-Added sections: All sections (new file)
+Version change: 1.0.0 → 1.1.0 (minor update - new section added)
+Modified principles: None (preserved existing)
+Added sections: VII. RAG Chatbot Architecture & Governance
 Removed sections: None
-Templates requiring updates: ✅ None (this is the initial file)
+Templates requiring updates: ⚠ pending (templates may need updates to reference new RAG principles)
 Follow-up TODOs: None
 -->
 
@@ -28,6 +28,60 @@ The UI must be premium, clean, educational, and futuristic aligned with Physical
 
 ### VI. Engineering Quality Excellence
 The website must run without any errors, warnings, or console issues. All imports must be valid, no unused components or files are allowed, strict TypeScript correctness required, clean folder structure mandatory, and all commands (`npm run start`, `npm run build`) must succeed without issues.
+
+### VII. RAG Chatbot Architecture & Governance
+
+#### A. System Isolation & Safety
+- All RAG chatbot code MUST live inside a `/backend` folder of this existing project.
+- No backend code may leak into Docusaurus build or runtime.
+- The frontend must communicate ONLY via HTTP API.
+- Failure of the chatbot must NEVER break the website.
+
+#### B. Approved Backend Stack (STRICT)
+- FastAPI for backend API
+- Qdrant as the ONLY vector database
+- Cohere embedding model for vector generation
+- OpenAI Agents SDK for final response synthesis
+- Python virtual environment required
+- Environment variables ONLY via `.env` file
+- No hardcoded secrets, URLs, or keys anywhere
+
+#### C. Knowledge & Retrieval Constraints
+- Chatbot knowledge source = website content ONLY
+- Data ingestion must be deterministic and reproducible
+- No hallucinations outside indexed website content
+- Retrieval must precede response generation (RAG is mandatory)
+- If an answer is not found, the bot must say it clearly
+
+#### D. Frontend Chatbot Integration
+- Chatbot UI must appear as a floating widget on the bottom-right
+- Frontend must use ChatKit for chat UI
+- Styling must adapt to the website theme (light/dark compatible)
+- UI must be non-blocking, lazy-loaded, and performance-safe
+- No global CSS pollution allowed
+
+#### E. API & Configuration Discipline
+- All required values (API keys, Qdrant URL, collection name, model names, ports)
+  must be requested explicitly and written to `.env`
+- No manual user setup after implementation
+- Backend must auto-validate configuration at startup
+- Clear error messages for misconfiguration
+
+#### F. Quality & Reliability Standards
+- Zero runtime errors
+- Zero uncaught exceptions
+- All APIs must be typed and validated
+- Backend must start cleanly with FastAPI
+- Frontend must handle backend downtime gracefully
+- All errors must be fixed, not documented
+
+#### G. Development Workflow (Spec-Driven)
+- RAG chatbot must have its OWN:
+  - spec.md
+  - plan.md
+  - tasks.md
+- Implementation is forbidden before spec & plan are approved
+- Any ambiguity must default to safety, simplicity, and determinism
 
 ## Additional Constraints
 
@@ -88,4 +142,4 @@ The website must run without any errors, warnings, or console issues. All import
 
 This constitution is the highest authority for the PhysicalAI & Humanoid Robotics textbook website project. All development, design, and architectural decisions must comply with the principles and requirements outlined in this document. Any amendments to this constitution require explicit documentation, approval from project stakeholders, and a migration plan for existing code. All pull requests and code reviews must verify compliance with these principles. Complexity must be justified with clear reasoning and alternatives considered. Use this constitution as the primary guidance for all development decisions.
 
-**Version**: 1.0.0 | **Ratified**: 2025-12-14 | **Last Amended**: 2025-12-14
+**Version**: 1.1.0 | **Ratified**: 2025-12-14 | **Last Amended**: 2025-12-14

@@ -1,0 +1,26 @@
+2025-12-17 23:52:51,511 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-17 23:52:51,538 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-18 00:14:11,033 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-18 00:14:11,533 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-18 00:14:13,118 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-18 00:14:14,698 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-18 00:14:14,706 - app.api.chat - ERROR - Error in chat endpoint: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-18 00:14:14,710 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-18 00:14:17,510 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-18 00:14:17,542 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-18 00:14:17,975 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-18 00:14:18,480 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-18 00:14:18,482 - app.api.chat - ERROR - Error in chat endpoint: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-18 00:14:18,483 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-18 00:14:23,561 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-18 00:14:23,585 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-18 00:14:24,462 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-18 00:14:25,173 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-18 00:14:25,175 - app.api.chat - ERROR - Error in chat endpoint: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-18 00:14:25,176 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-18 00:14:33,562 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-18 00:14:33,602 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-18 00:14:34,669 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-18 00:14:35,206 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-18 00:14:35,207 - app.api.chat - ERROR - Error in chat endpoint: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-18 00:14:35,208 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}

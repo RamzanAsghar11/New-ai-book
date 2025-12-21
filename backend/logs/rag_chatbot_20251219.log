@@ -1,0 +1,82 @@
+2025-12-19 00:05:50,115 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-19 00:05:50,141 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-19 00:06:30,881 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:06:30,900 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:06:31,819 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:06:48,625 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:06:48,639 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:06:49,506 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:06:56,565 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:06:56,586 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:06:57,792 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:06:57,912 - app.api.chat - ERROR - Error in chat endpoint: name 'system_prompt' is not defined
+2025-12-19 00:06:57,913 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: name 'system_prompt' is not defined
+2025-12-19 00:07:00,279 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:07:00,310 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:07:00,758 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:07:00,840 - app.api.chat - ERROR - Error in chat endpoint: name 'system_prompt' is not defined
+2025-12-19 00:07:00,841 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: name 'system_prompt' is not defined
+2025-12-19 00:07:05,374 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:07:05,397 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:07:05,830 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:07:05,915 - app.api.chat - ERROR - Error in chat endpoint: name 'system_prompt' is not defined
+2025-12-19 00:07:05,915 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: name 'system_prompt' is not defined
+2025-12-19 00:07:15,566 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:07:15,612 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:07:16,551 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:07:16,846 - app.api.chat - ERROR - Error in chat endpoint: name 'system_prompt' is not defined
+2025-12-19 00:07:16,847 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: name 'system_prompt' is not defined
+2025-12-19 00:08:52,035 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-19 00:08:52,040 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-19 00:09:46,409 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:09:46,434 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:09:47,432 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:09:48,844 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 404 Not Found"
+2025-12-19 00:09:48,884 - app.api.chat - ERROR - Error in chat endpoint: Error code: 404 - [{'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1main, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}]
+2025-12-19 00:09:48,885 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: Error code: 404 - [{'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1main, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}]
+2025-12-19 00:09:51,301 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:09:51,329 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:09:51,754 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:09:52,358 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 404 Not Found"
+2025-12-19 00:09:52,361 - app.api.chat - ERROR - Error in chat endpoint: Error code: 404 - [{'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1main, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}]
+2025-12-19 00:09:52,361 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: Error code: 404 - [{'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1main, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}]
+2025-12-19 00:09:58,070 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:09:58,093 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:09:59,593 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:10:01,214 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 404 Not Found"
+2025-12-19 00:10:01,215 - app.api.chat - ERROR - Error in chat endpoint: Error code: 404 - [{'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1main, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}]
+2025-12-19 00:10:01,216 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: Error code: 404 - [{'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1main, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}]
+2025-12-19 00:10:09,442 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:10:09,515 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:10:10,427 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:10:11,010 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 404 Not Found"
+2025-12-19 00:10:11,026 - app.api.chat - ERROR - Error in chat endpoint: Error code: 404 - [{'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1main, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}]
+2025-12-19 00:10:11,026 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: Error code: 404 - [{'error': {'code': 404, 'message': 'models/gemini-1.5-flash is not found for API version v1main, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.', 'status': 'NOT_FOUND'}}]
+2025-12-19 00:11:10,796 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-19 00:11:10,802 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-19 00:11:41,203 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:11:41,228 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:11:42,229 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:11:52,581 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:11:52,598 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:11:53,547 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:11:58,732 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-12-19 00:12:16,283 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:12:16,314 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:12:17,515 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:12:22,055 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-12-19 00:13:21,111 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:13:21,136 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:13:22,333 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:13:26,569 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-12-19 00:14:47,057 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:14:47,080 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:14:48,320 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:15:08,556 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:15:08,589 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:15:10,596 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:15:16,824 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-12-19 00:15:51,269 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-19 00:15:51,286 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-19 00:15:52,562 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-19 00:15:56,420 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"

@@ -1,0 +1,14 @@
+2025-12-22 00:01:35,881 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-22 00:01:35,899 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-22 00:03:38,176 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-22 00:03:38,203 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-22 00:04:15,605 - app.middleware.error_handler - ERROR - HTTP Exception: 404 - Not Found
+2025-12-22 00:04:32,250 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-22 00:04:32,275 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-22 00:04:34,460 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-22 00:27:47,043 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-22 00:27:47,117 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-22 00:27:49,607 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-22 00:27:55,642 - httpx - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1beta/openai/chat/completions "HTTP/1.1 200 OK"
+2025-12-22 01:19:20,403 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-22 01:19:20,439 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists

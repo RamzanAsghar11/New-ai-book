@@ -1,0 +1,424 @@
+2025-12-15 01:24:22,958 - app.utils.content_loader - WARNING - Docs path does not exist: /home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/app/../../../physicalai-robotics-course/docs
+2025-12-15 01:24:22,959 - app.utils.content_loader - ERROR - Docs path does not exist after trying alternatives: /home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/app/../../../physicalai-robotics-course/docs
+2025-12-15 01:26:27,263 - app.database.qdrant_client - ERROR - Error initializing Qdrant collection: [Errno 111] Connection refused
+2025-12-15 05:22:44,966 - app.database.qdrant_client - ERROR - Error initializing Qdrant collection: [Errno 111] Connection refused
+2025-12-15 05:22:54,256 - app.middleware.error_handler - ERROR - HTTP Exception: 404 - Not Found
+2025-12-15 05:22:54,273 - app.middleware.error_handler - ERROR - General Exception: Object of type datetime is not JSON serializable
+2025-12-15 05:22:54,287 - app.middleware.error_handler - ERROR - Traceback (most recent call last):
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 68, in __call__
+    await self.app(scope, receive, sender)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 20, in __call__
+    raise e
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 17, in __call__
+    await self.app(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 747, in __call__
+    await self.default(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 635, in not_found
+    raise HTTPException(status_code=404)
+starlette.exceptions.HTTPException
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 162, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 83, in __call__
+    await self.app(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 88, in __call__
+    response = await handler(request, exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/app/middleware/error_handler.py", line 18, in http_exception_handler
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 196, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 55, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 199, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type datetime is not JSON serializable
+
+2025-12-15 05:22:56,108 - app.middleware.error_handler - ERROR - HTTP Exception: 404 - Not Found
+2025-12-15 05:22:56,109 - app.middleware.error_handler - ERROR - General Exception: Object of type datetime is not JSON serializable
+2025-12-15 05:22:56,112 - app.middleware.error_handler - ERROR - Traceback (most recent call last):
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 68, in __call__
+    await self.app(scope, receive, sender)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 20, in __call__
+    raise e
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 17, in __call__
+    await self.app(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 747, in __call__
+    await self.default(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 635, in not_found
+    raise HTTPException(status_code=404)
+starlette.exceptions.HTTPException
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 162, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 83, in __call__
+    await self.app(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 88, in __call__
+    response = await handler(request, exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/app/middleware/error_handler.py", line 18, in http_exception_handler
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 196, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 55, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 199, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type datetime is not JSON serializable
+
+2025-12-15 05:36:20,722 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 05:36:21,108 - httpx - INFO - HTTP Request: PUT https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics "HTTP/1.1 200 OK"
+2025-12-15 05:36:21,126 - app.database.qdrant_client - INFO - Created Qdrant collection: physical_ai_humanoid_robotics
+2025-12-15 05:37:02,466 - app.middleware.error_handler - ERROR - HTTP Exception: 404 - Not Found
+2025-12-15 05:37:02,467 - app.middleware.error_handler - ERROR - General Exception: Object of type datetime is not JSON serializable
+2025-12-15 05:37:02,473 - app.middleware.error_handler - ERROR - Traceback (most recent call last):
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 68, in __call__
+    await self.app(scope, receive, sender)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 20, in __call__
+    raise e
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 17, in __call__
+    await self.app(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 747, in __call__
+    await self.default(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 635, in not_found
+    raise HTTPException(status_code=404)
+starlette.exceptions.HTTPException
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 162, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 83, in __call__
+    await self.app(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 88, in __call__
+    response = await handler(request, exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/app/middleware/error_handler.py", line 18, in http_exception_handler
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 196, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 55, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 199, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type datetime is not JSON serializable
+
+2025-12-15 05:37:02,720 - app.middleware.error_handler - ERROR - HTTP Exception: 404 - Not Found
+2025-12-15 05:37:02,721 - app.middleware.error_handler - ERROR - General Exception: Object of type datetime is not JSON serializable
+2025-12-15 05:37:02,724 - app.middleware.error_handler - ERROR - Traceback (most recent call last):
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 68, in __call__
+    await self.app(scope, receive, sender)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 20, in __call__
+    raise e
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 17, in __call__
+    await self.app(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 747, in __call__
+    await self.default(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 635, in not_found
+    raise HTTPException(status_code=404)
+starlette.exceptions.HTTPException
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 162, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 83, in __call__
+    await self.app(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 88, in __call__
+    response = await handler(request, exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/app/middleware/error_handler.py", line 18, in http_exception_handler
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 196, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 55, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 199, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type datetime is not JSON serializable
+
+2025-12-15 05:44:24,084 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 05:44:24,105 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 05:45:26,153 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 05:45:26,168 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 05:45:35,551 - app.middleware.error_handler - ERROR - HTTP Exception: 404 - Not Found
+2025-12-15 05:45:35,671 - app.middleware.error_handler - ERROR - General Exception: Object of type datetime is not JSON serializable
+2025-12-15 05:45:35,691 - app.middleware.error_handler - ERROR - Traceback (most recent call last):
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 68, in __call__
+    await self.app(scope, receive, sender)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 20, in __call__
+    raise e
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 17, in __call__
+    await self.app(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 747, in __call__
+    await self.default(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 635, in not_found
+    raise HTTPException(status_code=404)
+starlette.exceptions.HTTPException
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 162, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 83, in __call__
+    await self.app(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 88, in __call__
+    response = await handler(request, exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/app/middleware/error_handler.py", line 18, in http_exception_handler
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 196, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 55, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 199, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type datetime is not JSON serializable
+
+2025-12-15 05:45:35,987 - app.middleware.error_handler - ERROR - HTTP Exception: 404 - Not Found
+2025-12-15 05:45:35,988 - app.middleware.error_handler - ERROR - General Exception: Object of type datetime is not JSON serializable
+2025-12-15 05:45:35,991 - app.middleware.error_handler - ERROR - Traceback (most recent call last):
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 68, in __call__
+    await self.app(scope, receive, sender)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 20, in __call__
+    raise e
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 17, in __call__
+    await self.app(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 747, in __call__
+    await self.default(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/routing.py", line 635, in not_found
+    raise HTTPException(status_code=404)
+starlette.exceptions.HTTPException
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/errors.py", line 162, in __call__
+    await self.app(scope, receive, _send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/cors.py", line 83, in __call__
+    await self.app(scope, receive, send)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 88, in __call__
+    response = await handler(request, exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/app/middleware/error_handler.py", line 18, in http_exception_handler
+    return JSONResponse(
+           ^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 196, in __init__
+    super().__init__(content, status_code, headers, media_type, background)
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 55, in __init__
+    self.body = self.render(content)
+                ^^^^^^^^^^^^^^^^^^^^
+  File "/home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/venv/lib/python3.12/site-packages/starlette/responses.py", line 199, in render
+    return json.dumps(
+           ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type datetime is not JSON serializable
+
+2025-12-15 05:51:13,372 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 05:51:13,396 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 05:51:22,164 - app.middleware.error_handler - ERROR - HTTP Exception: 404 - Not Found
+2025-12-15 05:51:22,312 - app.middleware.error_handler - ERROR - HTTP Exception: 404 - Not Found
+2025-12-15 05:52:07,874 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 05:52:07,890 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 05:52:38,945 - app.middleware.error_handler - ERROR - HTTP Exception: 404 - Not Found
+2025-12-15 05:55:12,515 - app.utils.embedding_utils - ERROR - Error generating embedding for query: Client.embed() got an unexpected keyword argument 'input_type'
+2025-12-15 05:55:12,516 - app.api.chat - ERROR - Error in chat endpoint: 
+2025-12-15 05:55:12,517 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: 
+2025-12-15 05:55:35,921 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 05:55:38,490 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 05:56:03,796 - app.utils.content_loader - WARNING - Docs path does not exist: /home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/app/../../../physicalai-robotics-course/docs
+2025-12-15 05:56:03,797 - app.utils.content_loader - ERROR - Docs path does not exist after trying alternatives: /home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/backend/app/../../../physicalai-robotics-course/docs
+2025-12-15 05:56:16,202 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics "HTTP/1.1 200 OK"
+2025-12-15 05:57:46,720 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 05:58:22,292 - app.utils.embedding_utils - ERROR - Error generating embedding for query: Client.embed() got an unexpected keyword argument 'input_type'
+2025-12-15 05:58:22,293 - app.api.chat - ERROR - Error in chat endpoint: 
+2025-12-15 05:58:22,293 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: 
+2025-12-15 06:08:25,642 - app.utils.embedding_utils - ERROR - Error generating embedding for query: Client.embed() got an unexpected keyword argument 'input_type'
+2025-12-15 06:08:25,643 - app.api.chat - ERROR - Error in chat endpoint: 
+2025-12-15 06:08:25,644 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: 
+2025-12-15 06:20:41,362 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 06:20:41,379 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 06:21:08,241 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 06:21:08,257 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 06:22:01,216 - app.utils.embedding_utils - ERROR - Error generating embedding for query: invalid request: valid input_type must be provided with the provided model
+2025-12-15 06:22:01,218 - app.api.chat - ERROR - Error in chat endpoint: 
+2025-12-15 06:22:01,218 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: 
+2025-12-15 07:01:40,072 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 07:01:40,089 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 07:02:23,813 - app.utils.embedding_utils - ERROR - Error generating embedding for query: Client.embed() got an unexpected keyword argument 'input_type'
+2025-12-15 07:02:23,814 - app.api.chat - ERROR - Error in chat endpoint: 
+2025-12-15 07:02:23,814 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: 
+2025-12-15 07:23:21,006 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 07:23:21,019 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 07:23:27,403 - app.middleware.error_handler - ERROR - HTTP Exception: 404 - Not Found
+2025-12-15 07:28:42,464 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 07:28:42,480 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 08:22:24,186 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 08:22:24,200 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 08:22:37,326 - app.middleware.error_handler - ERROR - HTTP Exception: 404 - Not Found
+2025-12-15 08:25:11,075 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-15 08:25:11,085 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-15 08:25:12,525 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-15 09:00:14,608 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 09:00:14,634 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 09:01:17,470 - app.middleware.error_handler - ERROR - HTTP Exception: 405 - Method Not Allowed
+2025-12-15 09:02:46,806 - app.middleware.error_handler - ERROR - HTTP Exception: 405 - Method Not Allowed
+2025-12-15 09:22:28,499 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 09:22:28,514 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 09:22:47,271 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 09:22:47,287 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 09:30:31,807 - app.utils.content_loader - INFO - Loaded 52 content items from /home/ramzan/projects/Physical-Ai-And-Humanoid-Robotics-Book/physicalai-robotics-course/docs
+2025-12-15 09:30:31,808 - app.utils.embedding_utils - WARNING - Empty query provided for embedding
+2025-12-15 09:30:32,037 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics "HTTP/1.1 200 OK"
+2025-12-15 09:32:42,106 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 09:32:42,121 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 09:32:54,867 - app.middleware.error_handler - ERROR - HTTP Exception: 404 - Not Found
+2025-12-15 09:33:54,952 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-15 09:33:55,137 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-15 09:33:56,847 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-15 22:24:36,270 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 22:24:36,300 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 22:25:15,658 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-15 22:25:15,692 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-15 22:25:16,602 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-15 22:35:46,070 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 22:35:46,086 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 22:36:28,530 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-15 22:36:28,560 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-15 22:36:29,515 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-15 22:38:22,851 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 22:38:22,864 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 22:41:25,568 - app.middleware.error_handler - ERROR - Validation Error: [{'type': 'missing', 'loc': ('body', 'query'), 'msg': 'Field required', 'input': {'message': 'hello'}, 'url': 'https://errors.pydantic.dev/2.5/v/missing'}]
+2025-12-15 22:41:27,540 - app.middleware.error_handler - ERROR - Validation Error: [{'type': 'missing', 'loc': ('body', 'query'), 'msg': 'Field required', 'input': {'message': 'hello'}, 'url': 'https://errors.pydantic.dev/2.5/v/missing'}]
+2025-12-15 22:41:31,473 - app.middleware.error_handler - ERROR - Validation Error: [{'type': 'missing', 'loc': ('body', 'query'), 'msg': 'Field required', 'input': {'message': 'hello'}, 'url': 'https://errors.pydantic.dev/2.5/v/missing'}]
+2025-12-15 22:41:40,108 - app.middleware.error_handler - ERROR - Validation Error: [{'type': 'missing', 'loc': ('body', 'query'), 'msg': 'Field required', 'input': {'message': 'hello'}, 'url': 'https://errors.pydantic.dev/2.5/v/missing'}]
+2025-12-15 22:44:48,621 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 22:44:48,626 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 22:45:24,404 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-15 22:45:24,440 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-15 22:45:25,455 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-15 22:46:06,058 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-15 22:46:06,099 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-15 22:46:08,579 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-15 22:46:09,775 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-15 22:46:09,776 - app.api.chat - ERROR - Error in chat endpoint: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-15 22:46:09,777 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-15 22:46:12,833 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-15 22:46:12,853 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-15 22:46:13,255 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-15 22:46:14,001 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-15 22:46:14,002 - app.api.chat - ERROR - Error in chat endpoint: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-15 22:46:14,003 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-15 22:46:18,748 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-15 22:46:18,890 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-15 22:46:19,738 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-15 22:46:20,832 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-15 22:46:20,833 - app.api.chat - ERROR - Error in chat endpoint: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-15 22:46:20,834 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-15 22:46:29,866 - httpx - INFO - HTTP Request: POST https://api.cohere.com/v1/embed "HTTP/1.1 200 OK"
+2025-12-15 22:46:29,934 - app.utils.embedding_utils - INFO - Generated embedding for query
+2025-12-15 22:46:32,904 - httpx - INFO - HTTP Request: POST https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections/physical_ai_humanoid_robotics/points/search "HTTP/1.1 200 OK"
+2025-12-15 22:46:35,305 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2025-12-15 22:46:35,306 - app.api.chat - ERROR - Error in chat endpoint: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-15 22:46:35,306 - app.middleware.error_handler - ERROR - HTTP Exception: 500 - Error processing chat request: Error code: 401 - {'error': {'message': 'Incorrect API key provided: AIzaSyBw***************************eKe0. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2025-12-15 23:06:37,187 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 23:06:37,210 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 23:08:32,530 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 23:08:32,547 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 23:17:20,616 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 23:17:20,622 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 23:24:04,187 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 23:24:04,229 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 23:40:13,588 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 23:40:13,590 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
+2025-12-15 23:42:40,260 - httpx - INFO - HTTP Request: GET https://f5066ed0-cfb7-4466-bb0e-e94a6f9341e9.us-east4-0.gcp.cloud.qdrant.io:6333/collections "HTTP/1.1 200 OK"
+2025-12-15 23:42:40,263 - app.database.qdrant_client - INFO - Qdrant collection physical_ai_humanoid_robotics already exists
