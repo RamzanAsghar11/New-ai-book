@@ -64,21 +64,38 @@ async def chat_endpoint(query_request: QueryRequest):
         context = "\n\n".join(retrieved_content)
 
         # Generate response using OpenAI
-        prompt = f"""
-        You are a knowledgeable and friendly instructor for the Physical AI & Humanoid Robotics book. 
-            Your goal is to explain concepts clearly using the provided context. 
-            1. Use the context to answer, but explain it in a conversational, helpful tone and use greetings. 
-            2. If the user asks for details, then expand on the previous topic. otherwise reply shortly"
-            3. If information is truly missing, say you don't know, but suggest what they CAN find in the book.
+        # Determine language-specific prompt
+        if query_request.language == "ur":
+            # Urdu prompt
+            prompt = f"""
+            آپ فزیکل ای آئی اور ہیومنوائڈ روبوٹکس کی کتاب کے دانشور اور دوستانہ استاد ہیں۔
+            آپ کا مقصد فراہم کردہ سیاق و سباق کا استعمال کرتے ہوئے وضاحت کرنا ہے۔
+            1. جواب دینے کے لیے سیاق و سباق کا استعمال کریں، لیکن گفتگو کے لہجے میں وضاحت کریں اور مددگار ہوں اور سلام کریں۔
+            2. اگر صارف تفصیلات کا تقاضا کرتا ہے، تو پچھلے موضوع کو وسعت دیں، بصورت دیگر مختصر جواب دیں۔
+            3. اگر معلومات واقعی غائب ہیں، تو کہیں کہ آپ کو نہیں معلوم، لیکن یہ تجویز کریں کہ وہ کتاب میں کیا تلاش کر سکتے ہیں۔
 
-            
+            سیاق و سباق: {context}
 
-        Context: {context}
+            سوال: {query_request.query}
 
-        Question: {query_request.query}
+            جواب:
+            """
+        else:
+            # Default English prompt
+            prompt = f"""
+            You are a knowledgeable and friendly instructor for the Physical AI & Humanoid Robotics book.
+                Your goal is to explain concepts clearly using the provided context.
+                1. Use the context to answer, but explain it in a conversational, helpful tone and use greetings.
+                2. If the user asks for details, then expand on the previous topic. otherwise reply shortly"
+                3. If information is truly missing, say you don't know, but suggest what they CAN find in the book.
 
-        Answer:
-        """
+
+            Context: {context}
+
+            Question: {query_request.query}
+
+            Answer:
+            """
         
 
         # Initialize OpenAI client inside the function to avoid import-time issues

@@ -1,0 +1,277 @@
+{
+  "theme.ErrorPageContent.title": {
+    "message": "صفحہ نہیں ملا",
+    "description": "The title of the 404 page"
+  },
+  "theme.ErrorPageContent.subtitle": {
+    "message": "جس صفحے کو آپ تلاش کر رہے ہیں وہ موجود نہیں ہے۔",
+    "description": "The subtitle of the 404 page"
+  },
+  "theme.NotFound.title": {
+    "message": "صفحہ نہیں ملا",
+    "description": "The title of the 404 page"
+  },
+  "theme.NotFound.p1": {
+    "message": "جس صفحے کو آپ تلاش کر رہے ہیں وہ موجود نہیں ہے۔",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "براہ کرم ایڈریس بار میں ٹائپ کی گئی URL کی تصدیق کریں۔",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.admonition.note": {
+    "message": "نوٹ",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "اشارہ",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.danger": {
+    "message": "خطرہ",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "معلومات",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.caution": {
+    "message": "خبردار",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "نیوی گیشن بار",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "سائڈ بار پھیلائیں",
+    "description": "The ARIA label for the expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "سائڈ بار سکیڑیں",
+    "description": "The ARIA label for the collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "سائڈ بار بند کریں",
+    "description": "The ARIA label for the close button of mobile sidebar"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "سائڈ بار ٹوگل کریں",
+    "description": "The ARIA label for the toggle button of mobile sidebar"
+  },
+  "theme.docs.sidebar.responsiveSidebarButtonAriaLabel": {
+    "message": "سائڈ بار ٹوگل کریں",
+    "description": "The ARIA label for the responsive sidebar toggle button"
+  },
+  "theme.docs.sidebar.docSidebarItems.expandAllButtonTitle": {
+    "message": "سبھی کو پھیلائیں",
+    "description": "The ARIA label and title for expand all items button"
+  },
+  "theme.docs.sidebar.docSidebarItems.collapseAllButtonTitle": {
+    "message": "سبھی کو سکیڑیں",
+    "description": "The ARIA label and title for collapse all items button"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "سائڈ بار سکیڑیں",
+    "description": "The title attribute for the collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "سائ بار پھیلائیں",
+    "description": "The title attribute for the expand button of doc sidebar"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "دستاویزات کے صفحات کی نیوی گیشن",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "پچھلا",
+    "description": "The label used for the previous pagination button in docs"
+  },
+  "theme.docs.paginator.next": {
+    "message": "اگلا",
+    "description": "The label used for the next pagination button in docs"
+  },
+  "theme.docs.DocCard.categoryDescription": {
+    "message": "کل {count} ایسے آئیٹمز",
+    "description": "The default description for a category card"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "یہ {siteTitle} کا غیر جاری کردہ ورژن ہے۔",
+    "description": "The label used for an unreleased version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "یہ {siteTitle} کا ایک پرانا ورژن ہے جو اب تازہ کاری نہیں کیا جا رہا ہے۔",
+    "description": "The label used for an unmaintained version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "تازہ ترین دستاویزات کے لیے دیکھیں {latestVersionLink} ({versionLabel})",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "تازہ ترین",
+    "description": "The label used for the latest version suggestion link"
+  },
+  "theme.common.editThisPage": {
+    "message": "اس صفحے میں ترمیم کریں",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "ہیڈنگ کا مستقل لنک",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " {date} کو",
+    "description": "The words used to describe on which date a page was last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " {user} کی طرف سے",
+    "description": "The words used to describe by who the page was last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "آخری بار {atDate}{byUser} تازہ کیا گیا",
+    "description": "The sentence used to display when a page was last updated, and by who"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "اصل مینو پر واپس جائیں",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "ورژن منتخب کریں",
+    "description": "The label for the navbar versions dropdown on mobile"
+  },
+  "theme.common.skipToContent": {
+    "message": "مواد پر جائیں",
+    "description": "The skip to content label used for accessibility"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "اس صفحے میں",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "کاپی ہو گیا",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "کوڈ کلپ بورڈ پر کاپی کریں",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "کاپی",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "لفاف کو ٹوگل کریں",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "زبان منتخب کریں",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "ہوم",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "صفحہ کا ٹریل",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "دستاویزات کا سائڈ بار",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "ایک دستاویز کے ساتھ ٹیگ کیا گیا|{count} دستاویزات کے ساتھ ٹیگ کیا گیا",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "ٹیگ کیا گیا \"{tagName}\" کے ساتھ {nDocsTagged}",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "ورژن: {versionLabel}"
+  },
+  "theme.CodeBlock.showRemainingLines": {
+    "message": "باقی لائنز دکھائیں",
+    "description": "Button to expand the truncated lines in a code block"
+  },
+  "theme.CodeBlock.hideRemainingLines": {
+    "message": "باقی لائنز چھپائیں",
+    "description": "Button to collapse the expanded lines in a code block"
+  },
+  "theme.navbar.mobileSidebarMenu.toggleButton.close": {
+    "message": "مینو بند کریں",
+    "description": "The button title to close the mobile menu"
+  },
+  "theme.navbar.mobileSidebarMenu.toggleButton.open": {
+    "message": "مینو کھولیں",
+    "description": "The button title to open the mobile menu"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "ایک منٹ کا مطالعہ|{readingTime} منٹ کا مطالعہ",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "دیکھیں کہ {title} کیا کہتا ہے",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.blog.post.readMore": {
+    "message": "مزید پڑھیں",
+    "description": "The label used in blog post item excerpts to link to full posts"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "بلاگ پوسٹس کے صفحات کی نیوی گیشن",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newer": {
+    "message": "نیا",
+    "description": "The label used for the next post button in blog pagination"
+  },
+  "theme.blog.post.paginator.older": {
+    "message": "پرانا",
+    "description": "The label used for the previous post button in blog pagination"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "بلاگ کے حالیہ پوسٹس کی نیوی گیشن",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.blog.post.plurals": {
+    "message": "ایک پوسٹ|{count} پوسٹس",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} کے ساتھ ٹیگ کیا گیا \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "ٹیگز",
+    "description": "The title of the tag list page"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "ڈارک/لائٹ موڈ (فی الحال {mode})",
+    "description": "The ARIA label for the navbar color mode toggle"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "ڈارک موڈ",
+    "description": "The ARIA label for the dark color mode toggle in navbar"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "لائٹ موڈ",
+    "description": "The ARIA label for the light color mode toggle in navbar"
+  },
+  "theme.docs.sidebar.expandVersionToggle.ariaLabel": {
+    "message": "تمام ورژن دکھائیں",
+    "description": "The ARIA label for the version toggle that expands the version list"
+  },
+  "theme.docs.sidebar.expandVersionToggle.label": {
+    "message": "تمام ورژنز",
+    "description": "The label for the version toggle that expands the version list"
+  },
+  "theme.docs.sidebar.collapseVersionToggle.ariaLabel": {
+    "message": "ورژن کی فہرست کو سکیڑیں",
+    "description": "The ARIA label for the version toggle that collapses the version list"
+  },
+  "theme.docs.sidebar.collapseVersionToggle.label": {
+    "message": "ورژن کی فہرست",
+    "description": "The label for the version toggle that collapses the version list"
+  }
+}

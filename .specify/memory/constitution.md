@@ -1,9 +1,9 @@
 <!-- SYNC IMPACT REPORT:
-Version change: 1.0.0 → 1.1.0 (minor update - new section added)
+Version change: 1.1.0 → 1.2.0 (minor update - new section added)
 Modified principles: None (preserved existing)
-Added sections: VII. RAG Chatbot Architecture & Governance
+Added sections: VIII. Internationalization (i18n) & Multilingual Governance
 Removed sections: None
-Templates requiring updates: ⚠ pending (templates may need updates to reference new RAG principles)
+Templates requiring updates: ⚠ pending (templates may need updates to reference new i18n principles)
 Follow-up TODOs: None
 -->
 
@@ -83,6 +83,26 @@ The website must run without any errors, warnings, or console issues. All import
 - Implementation is forbidden before spec & plan are approved
 - Any ambiguity must default to safety, simplicity, and determinism
 
+### VIII. Internationalization (i18n) & Multilingual Governance
+
+1. English is the DEFAULT and PRIMARY language.
+2. Urdu is an OPTIONAL, user-selected secondary language.
+3. ONLY Docusaurus native i18n is allowed.
+   - locales directory is mandatory
+   - No runtime or third-party translation tools
+4. All docs and UI text must be translatable via structured markdown.
+5. Language switching must be explicit via UI (no auto-translation).
+6. Locale-based routing must follow Docusaurus standards (/en, /ur).
+7. Navbar, sidebar, homepage, and UI labels must respect selected language.
+8. English is the source of truth.
+   - Urdu must be derived from English
+   - No Urdu-only content without English equivalent
+9. RAG Chatbot must be language-aware:
+   - Detect selected website language
+   - Respond in the same language
+   - No hallucinated or inaccurate translations
+10. Translation quality must be formal, technical, and educational Urdu.
+
 ## Additional Constraints
 
 ### Technology Stack Requirements
@@ -142,4 +162,4 @@ The website must run without any errors, warnings, or console issues. All import
 
 This constitution is the highest authority for the PhysicalAI & Humanoid Robotics textbook website project. All development, design, and architectural decisions must comply with the principles and requirements outlined in this document. Any amendments to this constitution require explicit documentation, approval from project stakeholders, and a migration plan for existing code. All pull requests and code reviews must verify compliance with these principles. Complexity must be justified with clear reasoning and alternatives considered. Use this constitution as the primary guidance for all development decisions.
 
-**Version**: 1.1.0 | **Ratified**: 2025-12-14 | **Last Amended**: 2025-12-14
+**Version**: 1.2.0 | **Ratified**: 2025-12-14 | **Last Amended**: 2025-12-23

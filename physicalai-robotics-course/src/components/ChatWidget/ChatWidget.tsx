@@ -63,6 +63,8 @@ const ChatWidget: React.FC = () => {
     // Retry mechanism
     while (retryCount <= maxRetries) {
       try {
+        // Detect current language from URL or default to 'en'
+        const currentLocale = window.location.pathname.startsWith('/ur') ? 'ur' : 'en';
         // Call backend API - get URL from environment or use default
         const backendUrl = 'https://ramzan11-physical-ai-and-humanoid-robotics-book.hf.space';
         const history = messages.map(m => ({
@@ -72,11 +74,12 @@ const ChatWidget: React.FC = () => {
         const response = await callWithTimeout(`${backendUrl}/api/chat`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({ 
-            query: inputValue, 
+          body: JSON.stringify({
+            query: inputValue,
             history: history, // <--- Purani history add karein
-            top_k: 5, 
-            threshold: 0.3 // Threshold thoda kam karein taake result zyada milien
+            top_k: 5,
+            threshold: 0.3, // Threshold thoda kam karein taake result zyada milien
+            language: currentLocale // Send detected language to backend
           }),
         });
 

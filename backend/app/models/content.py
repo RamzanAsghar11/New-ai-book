@@ -23,6 +23,7 @@ class QueryRequest(BaseModel):
     top_k: int = 5  # Number of similar chunks to retrieve
     history: Optional[List[Dict[str, str]]] = []
     threshold: float = 0.5  # Minimum similarity threshold
+    language: str = "en"  # Language for response (default: English)
 
 
 class QueryResponse(BaseModel):
